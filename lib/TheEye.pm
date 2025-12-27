@@ -5,8 +5,8 @@ use Mouse;
 use POSIX qw/strftime/;
 use File::Util;
 use File::ShareDir 'dist_dir';
-use TAP::Parser qw/all/;
-use TAP::Parser::Aggregator qw/all/;
+use TAP::Parser;
+use TAP::Parser::Aggregator;
 use Time::HiRes qw(gettimeofday tv_interval);
 use Sys::Hostname;
 
